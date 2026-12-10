@@ -20,7 +20,7 @@ public class CategoryRestController {
 
     @GetMapping
     public ResponseEntity<List<Category>> findAllCategories() {
-        return ResponseEntity.ok().body(categoryRepository.findAllByOrderByNameAsc());
+        return ResponseEntity.ok().body(categoryRepository.findAllByOrderByIdDesc());
     }
 
     @PostMapping
